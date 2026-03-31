@@ -1,0 +1,9 @@
+pub mod simple_worker_pool;
+pub mod generic_worker_pool;
+pub mod managed_worker_pool;
+pub mod managed_worker_pool_with_shutdown;
+pub mod managed_worker_pool_with_panic_resilience;
+pub mod managed_worker_pool_with_monitoring;
+pub mod managed_worker_pool_guarded;
+pub mod managed_worker_pool_with_backpressure;
+pub mod managed_worker_pool_with_prioritization;

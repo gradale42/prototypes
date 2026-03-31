@@ -1,0 +1,10 @@
+[package]
+name = "worker_pool"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "worker_pool"
+path = "src/lib.rs"
+
+[dependencies]
